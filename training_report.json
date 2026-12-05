@@ -1,0 +1,96 @@
+{
+  "img_size": 224,
+  "batch": 16,
+  "head_epochs": 3,
+  "fine_tune_epochs": 2,
+  "classes": [
+    "Potato___Early_blight",
+    "Potato___healthy",
+    "Tomato___Early_blight",
+    "Tomato___Late_blight",
+    "Tomato___healthy"
+  ],
+  "train_accuracy": 0.9021,
+  "history": {
+    "accuracy": [
+      0.6099,
+      0.8432,
+      0.866,
+      0.8807,
+      0.9021
+    ],
+    "loss": [
+      1.0083,
+      0.481,
+      0.3652,
+      0.3179,
+      0.2399
+    ],
+    "val_accuracy": [
+      0.8602,
+      0.9194,
+      0.9194,
+      0.9247,
+      0.9032
+    ],
+    "val_loss": [
+      0.5056,
+      0.368,
+      0.3018,
+      0.2399,
+      0.2244
+    ]
+  },
+  "val_accuracy": 0.9247,
+  "per_class_accuracy": {
+    "Potato___Early_blight": 0.9744,
+    "Potato___healthy": 1.0,
+    "Tomato___Early_blight": 0.8462,
+    "Tomato___Late_blight": 0.8462,
+    "Tomato___healthy": 0.9744
+  },
+  "confusion_matrix": [
+    [
+      38,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      30,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      33,
+      5,
+      1
+    ],
+    [
+      0,
+      0,
+      3,
+      33,
+      3
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      38
+    ]
+  ],
+  "confusion_labels": [
+    "Potato___Early_blight",
+    "Potato___healthy",
+    "Tomato___Early_blight",
+    "Tomato___Late_blight",
+    "Tomato___healthy"
+  ]
+}

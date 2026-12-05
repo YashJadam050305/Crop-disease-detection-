@@ -1,4 +1,11 @@
-streamlit
-tensorflow-cpu
-pillow
-numpy
+# Pinned versions tested locally (Python 3.12) and compatible with
+# Streamlit Community Cloud on Python 3.11 (tensorflow-cpu 2.22.0
+# publishes a cp311 wheel; streamlit 1.68.0 requires Python >= 3.11).
+streamlit==1.68.0
+tensorflow-cpu==2.22.0
+pillow==13.0.0
+numpy==2.5.5
+# Only needed for downloading the dataset (prepare_data.py / train.py)
+# -- safe to omit when deploying the app alone.
+datasets==5.2.0
+huggingface-hub==2.6.0
